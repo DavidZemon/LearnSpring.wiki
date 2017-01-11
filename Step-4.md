@@ -1,13 +1,7 @@
 Database Preparation
 ====================
 
-For instructors and self-taught students, these instructions will walk you
-through what is necessary to prepare an H2 database for use with this course.
-
-Prerequisites
--------------
-
-* Java 8
+These instructions will walk you through what is necessary to prepare an H2 database for use with this course.
 
 Instructions
 ------------
@@ -43,7 +37,19 @@ Instructions
   when not in use, or reset the passwords to something secure (not a problem for
   temporary servers acquired via Union Pacific's SCP process).
 
-### For Self-Taught Students
+### For Students
+## Step 4A
+Some database queries and test cases have been written for you. Add the remaining database CRUD operations and tests.
 
-* Start the H2 server locally
-* More coming soon... Or not...
+1. Implement a create method.
+* Generate a new Pokemon ID using this.jdbcOperations.queryForObject("SELECT POKEMON_ID_SEQ.nextval FROM DUAL", Integer.class);
+* Use jdbcOperations.update(..) and write an insert query to add the new record inside the POKEMON table.
+* Write test cases for the new Create query
+
+2. Implement a delete method and a test case for that.
+
+## Step 4B
+In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
+
+## Step 4C
+You just completed implementing PokemonDao in Steps 1 and 2. Now you will do the same thing for PokemonLocationDao.
