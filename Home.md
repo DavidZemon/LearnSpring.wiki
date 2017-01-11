@@ -1,1 +1,1 @@
-Welcome to the LearnSpring wiki!
+Go to the [instructions](https://github.com/DavidZemon/LearnSpring/wiki/Lab-Instructions)!!!!
