@@ -38,12 +38,11 @@ These instructions will walk you through what is necessary to prepare an H2 data
 ### Step 4A
 Some database queries and test cases have been written for you. Add the remaining database CRUD operations and tests.
 
-1. Implement a create method.
-* Generate a new Pokemon ID using this.jdbcOperations.queryForObject("SELECT POKEMON_ID_SEQ.nextval FROM DUAL", Integer.class);
-* Use jdbcOperations.update(..) and write an insert query to add the new record inside the POKEMON table.
-* Write test cases for the new Create query
-
-2. Implement a delete method and a test case for that.
+* Implement a create method.
+  * Generate a new Pokemon ID using this.jdbcOperations.queryForObject("SELECT POKEMON_ID_SEQ.nextval FROM DUAL", Integer.class);
+  * Use jdbcOperations.update(..) and write an insert query to add the new record inside the POKEMON table.
+  * Write test cases for the new Create query
+* Implement a delete method and a test case for that.
 
 ### Step 4B
 In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
