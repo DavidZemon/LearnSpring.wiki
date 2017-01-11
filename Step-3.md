@@ -1,7 +1,7 @@
-## Instructions
+# Instructions
 Finish converting the project to use Java configuration.
 
-# Step 1
+## Step 1
 Add the beans listed below into MainConfig.java.
 1. Scanner
 2. randomNumberGenerator
