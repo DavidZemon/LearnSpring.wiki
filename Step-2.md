@@ -9,6 +9,6 @@ The RandomNumberGenerator bean has been created and is being loaded in Main. Con
 * Create a bean for the scanner and the printer.
   * The scanner bean requires "util:constant static-field="java.lang.System.in"
   * The printer bean requires "util:constant static-field="java.lang.System.out"
-  * With these bean, you can now remove your InputStream, PrintStream, and new Scanner(input) from Main.java
+  * With these beans, you can now remove your InputStream, PrintStream, and new Scanner(input) from Main.java
 * Create the HumanInterface bean. 
 * Your main class can now have just 3 lines of code. It will contain your try statement with "context.getBean(HumanInterface.class).run();"
