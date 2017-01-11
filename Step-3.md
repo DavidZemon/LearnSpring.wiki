@@ -1,5 +1,5 @@
-# Instructions
-Finish converting the project to use Java configuration.
+# Java Config
+One bean has already been converted from XML to Java Config. Convert the remaining beans to Java Config and delete the XML.
 
 ## Add all the beans
 Add the beans listed below into MainConfig.java.
