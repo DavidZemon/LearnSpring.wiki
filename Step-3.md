@@ -16,3 +16,6 @@ Add the Gameboard bean. This bean requires a size to be imported from our proper
 
 ## Step 3
 Remove the @ImportResource("classpath:spring-context.xml") and delete the XML file.
+
+## Step 4
+Run MainConfig.java and fix any issues that might come up.
