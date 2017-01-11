@@ -1,4 +1,4 @@
-# Step 2: Creating a Starter Spring XML Context
+# Instructions
 Convert the remaining classes to use Spring beans.
 
 ## Step 1
