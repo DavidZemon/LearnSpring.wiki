@@ -3,10 +3,7 @@ Database Preparation
 
 These instructions will walk you through what is necessary to prepare an H2 database for use with this course.
 
-Instructions
-------------
-
-### For Instructors
+## For Instructors
 
 * Acquire a shared machine that is accessible by all students. From  within 
   Union Pacific's network, a temporary, Linux server can be requested prior to 
@@ -37,8 +34,8 @@ Instructions
   when not in use, or reset the passwords to something secure (not a problem for
   temporary servers acquired via Union Pacific's SCP process).
 
-### For Students
-## Step 4A
+## For Students
+### Step 4A
 Some database queries and test cases have been written for you. Add the remaining database CRUD operations and tests.
 
 1. Implement a create method.
@@ -48,8 +45,8 @@ Some database queries and test cases have been written for you. Add the remainin
 
 2. Implement a delete method and a test case for that.
 
-## Step 4B
+### Step 4B
 In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
 
-## Step 4C
+### Step 4C
 You just completed implementing PokemonDao in Steps 1 and 2. Now you will do the same thing for PokemonLocationDao.
