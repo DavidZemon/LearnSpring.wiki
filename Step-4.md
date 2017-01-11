@@ -1,7 +1,6 @@
 Database Preparation
 ====================
-
-These instructions will walk you through what is necessary to prepare an H2 database for use with this course.
+These instructions will walk you through what is necessary to prepare an H2 database for use with this course. It teaches students how to complete labs 4A through 4C.
 
 ## For Instructors
 
