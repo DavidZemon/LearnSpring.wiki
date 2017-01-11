@@ -3,11 +3,11 @@ Finish converting the project to use Java configuration.
 
 ## Step 1
 Add the beans listed below into MainConfig.java.
-1. Scanner
-2. randomNumberGenerator
-3. pokemonDao
-4. pokemonLocationDao
-5. pokemonFactory
+* scanner
+* randomNumberGenerator
+* pokemonDao
+* pokemonLocationDao
+* pokemonFactory
 
 ## Step 2
 Add the Gameboard bean. This bean requires a size to be imported from our properties file.
