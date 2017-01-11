@@ -1,6 +1,6 @@
 # Introduction
 
-These is dem instructions. Do 'em.
+Today u iz gunna lurn how two spring.
 
 ## Step 1
 
