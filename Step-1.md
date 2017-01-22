@@ -1,7 +1,7 @@
-# Create a small application without Spring
+# Creation of a small application without Spring
 This first lab is simply a demonstration of the mess produced by dependency injection. We start with a basic "Hello World!" program and build a small application without Spring.
 
-## Instructions
+## About
 The demo will walk you through development of a simple program which which will create and spawn Pokemon on a map.
 * The following POJOS will be created and used within the application.
   * Pokemon POJO will contain information about Pokemon (id, hp, attack)
