@@ -1,5 +1,5 @@
 # Integrate with Spring XML
-This lab is intended to give you practice configuring your application using Spring. In the previous demo, you were shown how to extract a variable to a properties file, and a bean was created for the RandomNumberGenerator and is now being loaded in Main. Configure the remaining beans listed in Main.
+This lab is intended to give you practice configuring your application using Spring. In the previous demo, you were shown how to extract a variable into a properties file and create a bean. Use this information to configure the remaining beans within the Main class.
 
 
 
@@ -15,7 +15,7 @@ This lab is intended to give you practice configuring your application using Spr
   * Notice that this bean has more constructor args. Add an ID to beans which you need to reference and create the Gameboard bean. 
   * Add the context.getBean method in Main and verify that you can still run the application
   * Notice you now have unused variables in your Main method. Go ahead and remove them.
-* Configure the Scanner bean
+* Configure the Scanner bean.
   * The scanner bean requires a constant value System.in. You can use the following.
   ```
   <bean class="java.util.Scanner">
@@ -26,7 +26,7 @@ This lab is intended to give you practice configuring your application using Spr
   ```
   * Update the Main class to use context.getBean() to load the scanner. You can now remove your declaration of the input variable since that is no longer used
   * Verify you can still run your Main class.
-* Configure the Printstream bean
+* Configure the Printstream bean.
   * This is configured in the same way as the Scanner bean
 * Configure the HumanInterface bean.
   * Create your bean in the Spring XML file, and add IDs to any beans we need to reference
