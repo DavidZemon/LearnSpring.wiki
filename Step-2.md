@@ -1,7 +1,5 @@
-# Integrate with Spring XML
+# Integration with Spring XML
 This lab is intended to give you practice configuring your application using Spring. In the previous demo, you were shown how to extract a variable into a properties file and create a bean. Use this information to configure the remaining beans within the Main class.
-
-
 
 ## Instructions
 1. Configure PokemonDao and PokemonLocationDao beans.
