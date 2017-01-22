@@ -1,5 +1,5 @@
 # Integrate with Spring XML
-The RandomNumberGenerator bean has been created and is being loaded in Main. Convert the remaining classes to use Spring.
+In the previous demo, a bean called "RandomNumberGenerator" has been created and is being loaded in main. Convert the remaining classes to use Spring.
 
 ## Instructions
 * Create the beans pokemonDao and pokemonLocationDao first. These should be easiest because they don't require any constructor args. Remove the instantiation of these classes inside main and run Main.java. If it still runs, we're good.
