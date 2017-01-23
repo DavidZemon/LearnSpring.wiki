@@ -3,10 +3,10 @@ This chapter contains a demonstration of the mess produced by dependency injecti
 
 ## About
 The demo will walk you through development of a simple program which which will create and spawn Pokemon on a map.
-* The following POJOS will be created and used within the application.
-  * Pokemon POJO will contain information about Pokemon (id, hp, attack)
-  * PokemonLocation POJO will contain whereabouts for each Pokemon (x and y coordinates, pokemon Id)
-* Several classes will be implemented for storing and using this data
+* We will create the following POJOS
+  * Pokemon will contain information about Pokemon (id, hp, attack)
+  * PokemonLocation will contain whereabouts for each Pokemon (x and y coordinates, pokemon Id)
+* We will implement the following classes
   * RandomNumberGenerator will return a random integer value
   * PokemonFactory will use the RandomNumberGenerator to generate hp and attack values
   * PokemonDao will be used to store and retrieve Pokemon
