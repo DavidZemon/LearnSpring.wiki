@@ -2,7 +2,7 @@
 
 The pages listed below contain detailed instructions on how to complete each lab. It is recommended you use these instructions if you are learning how to use Spring for the first time.
 
-# Chapters
+# Labs
 
 0. [Chapter 1](Step-1)
 1. [Chapter 2](Step-2)
