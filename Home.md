@@ -1,6 +1,6 @@
 # Introduction
 
-The pages listed below contain detailed instructions on how to complete each lab. It is recommended you use these instructions if you are learning how to use Spring for the first time.
+The pages listed below contain information on demos and detailed instructions on how to complete each lab. It is recommended you use these instructions if you are learning how to use Spring for the first time.
 
 # Labs
 
