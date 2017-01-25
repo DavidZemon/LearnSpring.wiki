@@ -38,15 +38,17 @@ These instructions will walk you through what is necessary to prepare an H2 data
 Some database queries and test cases have been written for you. Add the remaining database CRUD operations and tests.
 
 1. Implement a create method which returns the newly created Pokemon ID.
-  * The method should generate a new Pokemon ID. You can use the following.
+  * Write a test case for the method which you are about to create.
+  * Your new create method should generate a new Pokemon ID. You can use the following query.
   ```
-  this.jdbcOperations.queryForObject("SELECT POKEMON_ID_SEQ.nextval FROM DUAL", Integer.class);
+  SELECT POKEMON_ID_SEQ.nextval FROM DUAL
   ```
-  * Write an INSERT query to insert the Pokemon into the database. You will use the "this.jdbcOperations.update(...) method to do that.
-  * Write test cases for the new method.
+  You can look at the following documentation to determine which method on the NamedParameterJdbcOperations interface to use.
+  http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/jdbc/core/namedparam/NamedParameterJdbcOperations.html
+  * Use the Pokemon ID that you acquired from the previous query to write an insert query. Again, choose the appropriate method to use from the NamedParameterJdbcOperations interface.
 * Implement a delete method
-  * You will use the "this.jdbcOperations.update(...) method and write your own query to delete the Pokemon from the database.
   * Write a test case for the new delete method
+  * Determine which method on the NamedParameterJdbcOperations interface to use.
 
 ### Lab 2
 In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
