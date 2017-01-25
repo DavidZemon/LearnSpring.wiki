@@ -51,7 +51,16 @@ Some database queries and test cases have been written for you. Add the remainin
   * Determine which method on the NamedParameterJdbcOperations interface to use.
 
 ### Lab 2
-In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
+In this lab, you are going to update your DAO to use named parameters. 
+1. Replace usage of JdbcOperations with NamedParameterJdbcOperations
+*  Provide a map of parameters in your NamedParameterJdbcOperations method calls
 
 ### Lab 3
-You just completed implementing PokemonDao in Steps 1 and 2. Now you will do the same thing for PokemonLocationDao.
+You just completed implementing PokemonDao. Now you will do the same thing for PokemonLocationDao.
+1. Update the create method with void return type and PokemonLocation as input
+  * Write a test case for the create method described above.
+  * Update the create method with usage of NamedParameterJdbcOperations
+* Update the getId method which returns an int and takes int x and int y as input
+  * Write the test case for the method described above
+  * Update the getId method with usage of NamedParameterJdbcOperations
+
