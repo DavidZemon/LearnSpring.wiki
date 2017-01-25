@@ -1,6 +1,6 @@
 Spring JDBC
 ====================
-These instructions will walk you through what is necessary to prepare an H2 database for use with this course. It teaches students how to complete labs 4A through 4C.
+These instructions teach you how to prepare an H2 database for use with this course. It will also walk you through the labs.
 
 ## Database Preparation - For Instructors and Self Taught Students
 
