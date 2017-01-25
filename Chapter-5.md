@@ -34,7 +34,7 @@ These instructions will walk you through what is necessary to prepare an H2 data
   temporary servers acquired via Union Pacific's SCP process).
 
 ## Instructions
-### Lab 4A
+### Lab 1
 Some database queries and test cases have been written for you. Add the remaining database CRUD operations and tests.
 
 1. Implement a create method which returns the newly created Pokemon ID.
@@ -48,8 +48,8 @@ Some database queries and test cases have been written for you. Add the remainin
   * You will use the "this.jdbcOperations.update(...) method and write your own query to delete the Pokemon from the database.
   * Write a test case for the new delete method
 
-### Lab 4B
+### Lab 2
 In the DAO, Replace JdbcOperations with NamedParameterJdbcOperations
 
-### Lab 4C
+### Lab 3
 You just completed implementing PokemonDao in Steps 1 and 2. Now you will do the same thing for PokemonLocationDao.
