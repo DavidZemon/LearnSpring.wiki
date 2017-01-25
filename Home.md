@@ -4,7 +4,7 @@ The pages listed below contain information on demos and detailed instructions on
 
 # Labs
 
-0. [Chapter 1](Chapter 1)
-1. [Chapter 2](Chapter 2)
-2. [Chapter 4](Chapter 4)
-3. [Chapter 5](Chapter 5)
+* [Chapter 1](Chapter 1)
+* [Chapter 2](Chapter 2)
+* [Chapter 4](Chapter 4)
+* [Chapter 5](Chapter 5)
