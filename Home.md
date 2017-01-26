@@ -8,4 +8,4 @@ The pages listed below contain information on demos and detailed instructions on
 * [Chapter 2](Chapter 2)
 * [Chapter 4](Chapter 4)
 * [Chapter 6](Chapter 6)
-* [Chapter 7](Chapter 7)
+* [Chapter 9](Chapter 9)
