@@ -11,13 +11,12 @@ You've just been shown how to write a simple "Hello World" Spring MVC project. T
   * Write the implementation for this method.
 
 ### Lab 2
-1. Create the PokemonController class and test case. The controller should have one "get" method with int parameter "id" and return type Pokemon.
+1. Create a new PokemonController following similar patterns to the heartbeat Controller. The controller should have one "get" method with int parameter "id" and return type Pokemon.
 
 ### Lab 3
 Add remaining crud operations to the controller.
 
-1. Modify the get method from a RequestParam to a PathVariable.
-* Implement the create method.
+1. Implement the create method.
   * Create a new POJO named PokemonCreateRequest which stores the id and hp each as type Integer.
   * Write a test case for the create method.  It will take a parameter PokemonCreateRequest and will return type Pokemon.
   * Implement the create method as described above.
