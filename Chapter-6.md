@@ -63,4 +63,6 @@ You just completed implementing PokemonDao. Now you will do the same thing for P
 * Update the getId method which returns an int and takes int x and int y as input
   * Write the test case for the method described above
   * Update the getId method with usage of NamedParameterJdbcOperations
+* Now that the data has been fully persisted, we should no longer be using the command line to generate data anymore.
+  * In the HumanInterface run method, remove the prompt asking users to input number of Pokemon
 
