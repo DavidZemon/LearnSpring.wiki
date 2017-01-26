@@ -1,4 +1,4 @@
-# REST Basics
+# Handling Requests
 You've just been shown how to write a simple "Hello World" Spring MVC project. The labs in this Chapter will help you understand the basic components in a Spring MVC project.
 
 ## Instructions
