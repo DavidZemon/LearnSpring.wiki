@@ -57,6 +57,7 @@ In this lab, you are going to update your DAO to use named parameters.
 
 ### Lab 3
 You just completed implementing PokemonDao. Now you will do the same thing for PokemonLocationDao.
+
 1. Update the create method with void return type and PokemonLocation as input
   * Write a test case for the create method described above.
   * Update the create method with usage of NamedParameterJdbcOperations
