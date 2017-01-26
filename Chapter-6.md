@@ -52,6 +52,7 @@ Some database queries and test cases have been written for you. Add the remainin
 
 ### Lab 2
 In this lab, you are going to update your DAO to use named parameters. 
+
 1. Replace usage of JdbcOperations with NamedParameterJdbcOperations
 *  Provide a map of parameters in your NamedParameterJdbcOperations method calls
 
