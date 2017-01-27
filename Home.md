@@ -4,8 +4,8 @@ The pages listed below contain information on demos and detailed instructions on
 
 # Labs
 
-* [Chapter 1](Chapter 1)
-* [Chapter 2](Chapter 2)
-* [Chapter 4](Chapter 4)
-* [Chapter 6](Chapter 6)
-* [Chapter 9](Chapter 9)
+* [Chapter 1 - Application without Spring](Chapter 1)
+* [Chapter 2 - XML Config](Chapter 2)
+* [Chapter 4 - Java Config](Chapter 4)
+* [Chapter 6 - Spring JDBC](Chapter 6)
+* [Chapter 9 - Handling Requests](Chapter 9)
