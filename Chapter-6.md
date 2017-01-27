@@ -1,7 +1,6 @@
 Spring JDBC
 ====================
-These instructions teach you how to prepare an H2 database for use with this course. It will also walk you through the
-labs.
+The labs in this chapter will give you the experience you need to learn how to use databases. If you are self-taught, the instructions in src/main/resources/DatabasePreparation teach you how to prepare an H2 database for use with this course.
 
 ## Instructions
 ### Lab 1
