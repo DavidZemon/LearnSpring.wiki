@@ -10,8 +10,28 @@ In the previous demo, we created an exception handler to handle MyCustomExcption
   * Attack cannot be null. Attack must also be greater than one (both create and update)
 
 ### Lab 2
-You've just been introduced to using javax.validation.constraints as a replacement for validating your request in Java. Now try storing all your request validation error messages into one file.
-1. Create a file named ValidationMessages.properties. Store one error message in this file
-  * Example: Add this line in your file: validation.id.null=Pokemon ID cannot be null
-* Reference the new property in your Controller. You can do so by inserting the variable name in between two curly braces {}
-  * Instead of @NotNull(message = "{validation.hp.null}")
+In this lab you're going to replace all existing validation in Java with bean validation.
+
+1. Remove the validation we added inside Pokemon Controller (from Lab 1). Also delete the custom exception class and exception handler method that we added in the last lab. Keep the test cases though. Our goal is to make those tests pass.
+* Add the following dependencies to your pom
+  ```.xml
+  <dependency>
+    <groupId>javax.validation</groupId>
+    <artifactId>validation-api</artifactId>
+    <version>1.0.0.GA</version>
+  </dependency>
+  
+  <dependency>
+     <groupId>org.hibernate</groupId>
+     <artifactId>hibernate-validator</artifactId>
+     <version>4.3.2.Final</version>
+     <scope>runtime</scope>
+  </dependency>
+  ```
+* Inside Pokemon controller, add @Valid next to the existing RequestBody annotation inside the create and update methods.
+* Add all necessary bean validation annotations in PokemonCreateRequest and PokemonUpdateRequest
+  * You can find a list of annotations here: http://docs.oracle.com/javaee/6/tutorial/doc/gircz.html
+  * Be sure to add error messages in the annotation parameters
+* Write an exception handler for when the request is invalid
+  * Run one of your controller tests to figure out which exception gets thrown.
+  * Add a handler method for this exception. You can use your debugger to figure out where your error messages get stored inside the exception.
