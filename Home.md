@@ -9,3 +9,4 @@ The pages listed below contain information on demos and detailed instructions on
 * [Chapter 4 - Java Config](Chapter 4)
 * [Chapter 6 - Spring JDBC](Chapter 6)
 * [Chapter 9 - Handling Requests](Chapter 9)
+* [Chapter 10 - Error Handling and Validation](Chapter 10)
