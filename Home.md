@@ -7,6 +7,7 @@ The pages listed below contain information on demos and detailed instructions on
 * [Chapter 1 - Demo - Application without Spring](Chapter 1 Demo)
 * [Chapter 2 - Demo - XML Config](Chapter 2 Demo)
 * [Chapter 2 - Lab - XML Config](Chapter 2 Lab)
+* [Chapter 4 - Demo - Java Config](Chapter 4 Demo)
 * [Chapter 4 - Lab - Java Config](Chapter 4 Lab)
 * [Chapter 6 - Lab - Spring JDBC](Chapter 6 Lab)
 * [Chapter 9 - Lab - Handling Requests](Chapter 9 Lab)
