@@ -37,7 +37,7 @@ In this lab you're going to replace all existing validation in Java with bean va
   * Add a handler method for this exception. You may need to use your debugger to learn how to properly format the error response.
 
 ### Lab 3
-In this lab you're going to store all your message descriptors in a properties file and create custom annotations.
+In this lab you're going to store all your message descriptors for `PokemonCreateRequest` and  `PokemonUpdateRequest` into a properties file.  You will also create and use custom annotations for `@Attack`and `@HitPoints`.
 
 1. Create a new file inside `src/main/resources` named `ValidationMessages.properties`.
 * Move the error descriptors within `PokemonCreateRequest` and `PokemonUpdateRequest` into the new properties file.
