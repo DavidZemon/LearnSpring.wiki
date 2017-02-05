@@ -41,16 +41,17 @@ In this lab you're going to store all your message descriptors in a properties f
 
 1. Create a new file inside the resources package named ValidationMessages.properties.
 * Move the error descriptors within PokemonCreateRequest and PokemonUpdateRequest into the new properties file.
-  * Example: One line in ValidationMessages.properties might look like this: 
+  * Example: Your first line inside ValidationMessages.properties might look like this: 
 
      ```validation.id.null=Pokemon ID cannot be null```. 
 
-  The associated validation in PokemonUpdateRequest will now look like this: 
-    ```
-      public class PokemonUpdateRequest {
-        @NotNull(message = "{validation.id.null}")
-        private Integer id;
-    ```
+    The associated validation in PokemonUpdateRequest will now look like this: 
+      ```
+        public class PokemonUpdateRequest {
+          @NotNull(message = "{validation.id.null}")
+          private Integer id;
+      ```
+  * You should end up with at least 5 properties. Again, this is just for PokemonCreateRequest and PokemonUpdateRequest.
   * Verify that your tests still run.
 * Create and use your own custom annotations for Attack and HitPoints
   * Use the example provided in class for help writing your annotation
