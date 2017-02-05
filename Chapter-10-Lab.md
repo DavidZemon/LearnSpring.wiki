@@ -35,3 +35,22 @@ In this lab you're going to replace all existing validation in Java with bean va
 * Write an exception handler for when the request is invalid
   * Run one of your controller tests to figure out which exception gets thrown.
   * Add a handler method for this exception. You can use your debugger to figure out where your error messages get stored inside the exception.
+
+### Lab 3
+In this lab you're going to store all your message descriptors in a properties file and gain experience creating custom annotations.
+
+1. Create a new file inside the resources package named ValidationMessages.properties.
+* Move the error descriptors within PokemonCreateRequest and PokemonUpdateRequest into the new properties file.
+  * Example: One line in ValidationMessages.properties might look like this: 
+
+     ```validation.id.null=Pokemon ID cannot be null```. 
+
+  The associated validation in PokemonUpdateRequest will now look like this: 
+    ```
+      public class PokemonUpdateRequest {
+        @NotNull(message = "{validation.id.null}")
+        private Integer id;
+    ```
+  * Verify that your tests still run.
+* Create and use your own custom annotations for Attack and HitPoints
+  * Use the example provided in class for help writing your annotation
