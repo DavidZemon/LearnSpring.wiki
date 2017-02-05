@@ -1,5 +1,5 @@
 # Exception Handling and Validation
-In the previous demo, we created an exception handler to handle MyCustomExcption from within the HeartBeatController. This lab will build off the previous and you will write your own exception handling method.
+In the previous demo, we created an exception handler to handle MyCustomException thrown from the HeartbeatController. This lab will build off the previous and you will write your own exception handling method.
 
 ## Instructions
 ### Lab 1
