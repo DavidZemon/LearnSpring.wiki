@@ -12,7 +12,7 @@ In the previous demo, we created an exception handler to handle `MyCustomExcepti
 ### Lab 2
 In this lab you're going to replace all existing validation in Java with bean validation.
 
-1. Remove the validation we added inside Pokemon Controller (from Lab 1). Also delete the custom exception class and exception handler method that we added in the last lab. Keep the test cases though. Our goal is to make those tests pass.
+1. Remove the validation we added inside `PokemonController` (from Lab 1). Also delete the custom exception class and exception handler method that we added in the last lab. Keep the test cases though. Our goal is to make those tests pass.
 * Add the following dependencies to your pom
   ```.xml
   <dependency>
@@ -28,8 +28,8 @@ In this lab you're going to replace all existing validation in Java with bean va
      <scope>runtime</scope>
   </dependency>
   ```
-* Inside Pokemon controller, add @Valid next to the existing RequestBody annotation inside the create and update methods.
-* Add all necessary bean validation annotations in PokemonCreateRequest and PokemonUpdateRequest
+* Inside `PokemonController`, add @Valid next to the existing RequestBody annotation inside the create and update methods.
+* Add all necessary bean validation annotations in `PokemonCreateRequest` and `PokemonUpdateRequest`
   * You can find a list of annotations here: http://docs.oracle.com/javaee/6/tutorial/doc/gircz.html
   * Be sure to add error messages in the annotation parameters
 * Write an exception handler for when the request is invalid
