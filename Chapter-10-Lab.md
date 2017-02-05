@@ -54,4 +54,4 @@ In this lab you're going to store all your message descriptors in a properties f
   * You should end up with at least 5 properties. Again, this is just for `PokemonCreateRequest` and `PokemonUpdateRequest`.
   * Verify that your tests still run.
 * Create and use custom annotations for `@Attack`and `@HitPoints`.
-  * Use the example provided in class for help writing your annotations.
+  * Use the example provided in class if you need help.
