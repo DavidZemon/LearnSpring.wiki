@@ -28,20 +28,20 @@ In this lab you're going to replace all existing validation in Java with bean va
      <scope>runtime</scope>
   </dependency>
   ```
-* Inside `PokemonController`, add @Valid next to the existing RequestBody annotation inside the create and update methods.
+* Inside `PokemonController`, add `@Valid` next to the existing RequestBody annotation inside the create and update methods.
 * Add all necessary bean validation annotations in `PokemonCreateRequest` and `PokemonUpdateRequest`
   * You can find a list of annotations here: http://docs.oracle.com/javaee/6/tutorial/doc/gircz.html
   * Be sure to add error messages in the annotation parameters
 * Write an exception handler for when the request is invalid
   * Run one of your controller tests to figure out which exception gets thrown.
-  * Add a handler method for this exception. You can use your debugger to figure out where your error messages get stored inside the exception.
+  * Add a handler method for this exception. You may need to use your debugger to learn how to properly format the error response.
 
 ### Lab 3
 In this lab you're going to store all your message descriptors in a properties file and gain experience creating custom annotations.
 
-1. Create a new file inside the resources package named ValidationMessages.properties.
-* Move the error descriptors within PokemonCreateRequest and PokemonUpdateRequest into the new properties file.
-  * Example: Your first line inside ValidationMessages.properties might look like this: 
+1. Create a new file inside the resources package named `ValidationMessages.properties`.
+* Move the error descriptors within `PokemonCreateRequest` and `PokemonUpdateRequest` into the new properties file.
+  * Example: Your first line inside `ValidationMessages.properties` might look like this: 
 
      ```validation.id.null=Pokemon ID cannot be null```. 
 
@@ -51,7 +51,7 @@ In this lab you're going to store all your message descriptors in a properties f
           @NotNull(message = "{validation.id.null}")
           private Integer id;
       ```
-  * You should end up with at least 5 properties. Again, this is just for PokemonCreateRequest and PokemonUpdateRequest.
+  * You should end up with at least 5 properties. Again, this is just for `PokemonCreateRequest` and `PokemonUpdateRequest`.
   * Verify that your tests still run.
-* Create and use your own custom annotations for Attack and HitPoints
-  * Use the example provided in class for help writing your annotation
+* Create and use custom annotations for `@Attack`and `@HitPoints`.
+  * Use the example provided in class for help writing your annotations.
