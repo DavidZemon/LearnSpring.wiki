@@ -1,13 +1,13 @@
 # Exception Handling and Validation
-In the previous demo, we created an exception handler to handle MyCustomException thrown from the HeartbeatController. This lab will build off the previous and you will write your own exception handling method.
+In the previous demo, we created an exception handler to handle `MyCustomException` thrown from the `HeartbeatController`. This lab will build off the previous and you will write your own exception handling method.
 
 ## Instructions
 ### Lab 1
-1. Create a new class named BadRequestException to be thrown when you encounter a bad request. It's a good idea for this class to take a String param so that you can customize the error message
-* Inside PokemonControllerTest, write tests for the following rules. The tests should check that the response status is 400(Bad Request) and they should verify the correct error message was returned.
+1. Create a new class named `BadRequestException` to be thrown when you encounter a bad request. It is a good idea for this class to take a String parameter so that you can customize the error message
+* Inside `PokemonControllerTest`, write tests for the following rules. The tests should verify that the response status is 400 (Bad Request) and that the correct error message was returned.
   * Cannot update with a null ID
-  * HP cannot be null. HP must also be greater than one and less than 100 (both create and update)
-  * Attack cannot be null. Attack must also be greater than one (both create and update)
+  * HP cannot be null. HP must be greater than one and less than 100 (both create and update)
+  * Attack cannot be null. Attack must be greater than one (both create and update)
 
 ### Lab 2
 In this lab you're going to replace all existing validation in Java with bean validation.
