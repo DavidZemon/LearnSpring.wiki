@@ -19,7 +19,7 @@ remaining beans within the Main class.
   * Notice you now have unused variables in your `main()` method. Go ahead and remove them.
 * Configure the `Scanner` bean.
   * The scanner bean requires a constant value: `System.in`. You can use the following snippet for creating beans from
-    constants. Note that your IDE may complain about `util` not being valid. Try searching the Internet for a solution.
+    constants.
   ```xml
   <bean class="java.util.Scanner">
       <constructor-arg>
@@ -27,6 +27,17 @@ remaining beans within the Main class.
       </constructor-arg>
   </bean>
   ```
+  * Note that your IDE may complain about `util` not being valid. Add this at the top of your file.
+  ```xml
+  <?xml version="1.0" encoding="UTF-8"?>
+      <beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:util="http://www.springframework.org/schema/util"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+         http://www.springframework.org/schema/beans/spring-beans.xsd
+         http://www.springframework.org/schema/util
+         http://www.springframework.org/schema/util/spring-util.xsd">
+     ```
   * Update the `main()` method to acquire a `Scanner` instance from the Spring container, just like the previous beans.
     You can now remove your declaration of the input variable since that is no longer used.
   * Verify you can still run `main()`.
