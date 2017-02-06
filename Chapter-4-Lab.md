@@ -11,7 +11,7 @@ you. Convert the remaining beans to Java Config and delete the XML.
    * `pokemonFactory`
    * `gameBoard`
      * This bean requires a size to be imported from our properties file.
-     * Use `@Value("${default-map-size}") final String size` as a parameter to the `gameBoard()` method
+     * Use `@Value("${default-map-size}") final int size` as a parameter to the `gameBoard()` method
      * Import properties by adding `@PropertySource("...")` where the argument to the annotation is the path to your
        properties file. Note that, in the case of multiple properties file, an array of `String`s can be used.
 2. Remove the XML configuration file its reference
