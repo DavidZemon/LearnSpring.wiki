@@ -9,6 +9,8 @@ The pages listed below contain information on demos and detailed instructions on
 * [Chapter 2 - Lab - XML Config](Chapter 2 Lab)
 * [Chapter 4 - Demo - Java Config](Chapter 4 Demo)
 * [Chapter 4 - Lab - Java Config](Chapter 4 Lab)
+* [Chapter 5 - Demo - Java Configuration Best Practices](Chapter 5 Demo)
+* [Chapter 6 - Demo - Spring JDBC](Chapter 6 Demo)
 * [Chapter 6 - Lab - Spring JDBC](Chapter 6 Lab)
 * [Chapter 9 - Lab - Handling Requests](Chapter 9 Lab)
 * [Chapter 10 - Lab - Error Handling and Validation](Chapter 10 Lab)
