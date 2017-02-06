@@ -34,9 +34,9 @@ remaining beans within the Main class.
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
        xmlns:util="http://www.springframework.org/schema/util"
        xsi:schemaLocation="http://www.springframework.org/schema/beans
-         http://www.springframework.org/schema/beans/spring-beans.xsd
+         http://www.springframework.org/schema/beans/spring-beans-4.3.xsd
          http://www.springframework.org/schema/util
-         http://www.springframework.org/schema/util/spring-util.xsd">
+         http://www.springframework.org/schema/util/spring-util-4.3.xsd">
      ```
   * Update the `main()` method to acquire a `Scanner` instance from the Spring container, just like the previous beans.
     You can now remove your declaration of the input variable since that is no longer used.
