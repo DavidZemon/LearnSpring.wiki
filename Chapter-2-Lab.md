@@ -42,7 +42,9 @@ remaining beans within the Main class.
     You can now remove your declaration of the input variable since that is no longer used.
   * Verify you can still run `main()`.
 * Configure the `PrintStream` bean
-  * This is configured in the same way as the `Scanner` bean
+  ```.xml
+  <util:constant id="printStream" static-field="java.lang.System.out"/>
+  ```
 * Configure the `HumanInterface` bean
   * Create your bean in the Spring context file, and add IDs to any beans we need to reference.
   * Clean up the `main()` method. Within the `try` block, you only need to get the `HumanInterface` bean and call the
