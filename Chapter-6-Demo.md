@@ -121,5 +121,29 @@ rescue you from this burden and make your tests fully repeatable.
 *  Run your unit tests a couple more times to ensure they run and return the database to its previous state when the
    tests finish
 
+Demo 2 - DbSetup, a Testing Utility
+-----------------------------------
+
+Transactions were a big step forward, but we still are dependent on the database containing specific information prior
+to invoking our tests. DbSetup is a database testing tool that is here to rescue us.
+
+1. Utilizing `DbSetup` will require adding a new Maven dependency to our project: `com.ninja-squad:DbSetup`. It should
+   be added to the project with its scope set to `test`. At the time of this write-up, version 2.1.0 is the latest, and
+   is tested with these labs to work well.
+*  By default, `DbSetup` does not interact with Spring's transactions, and that's a real pity. Thankfully, the Internet
+   has come to our rescue by providing a [TransactionAwareDestination][3]. I have copied it into this project with
+   nothing more than formatting fixes (whitespace, curly braces, and prefixing various invocations with `this.`). You
+   _do not_ need to know anything about this class, other than it does some magic. Please download [this version][4] to
+   your computer and save it under
+   `<project root>/src/test/java/com/uprr/app/tng/spring/dao/TransactionAwareDestination.java`.
+*  The basis of DbSetup is simple: create an instance of `DbSetup` and provide a list of operations into its constructor
+   that should be performed on the database at the start of the test, and then invoke the `.launch()` method prior to
+   running the test. This should be done before every method in the test class. If the operations are identical for
+   every test, then the instantiation and invocation of `DbSetup` can be performed in JUnit's `@Before` method,
+   otherwise they will need to reside in each method individually.
+*  Use the static methods on `com.ninja_squad.dbsetup.Operations` to help write the operations necessary for each test.
+
 [1]: http://repo2.maven.org/maven2/com/h2database/h2/1.4.193/h2-1.4.193.jar
 [2]: https://github.com/DavidZemon/GenerateH2Database
+[3]: https://gist.github.com/arey/6453086
+[4]: https://raw.githubusercontent.com/DavidZemon/LearnSpring/master/src/test/java/com/uprr/app/tng/spring/dao/TransactionAwareDestination.java
