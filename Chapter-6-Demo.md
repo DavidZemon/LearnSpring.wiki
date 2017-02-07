@@ -55,7 +55,7 @@ interface for running queries against the database. Access this interface by poi
 `http://<hostname>:8082/`. Once there, you will be prompted for four pieces of information:
 
 * Driver Class: `org.h2.Driver`
-* JDBC URL: `jdbc:h2:tcp://<hostname>:9092/~/learn-spring/db/pokemon`
+* JDBC URL: `jdbc:h2:tcp://<hostname>:9092/~/learn-spring/db/pokemon;SCHEMA=<USERNAME>`
 * User Name: Provided by instructor
 * Password: Provided by instructor
 
