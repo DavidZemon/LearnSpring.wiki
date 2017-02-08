@@ -7,11 +7,12 @@ In this chapter, we're going to show the basics of putting a Java application on
 related to Spring in any way. This chapter largely covers what is known as Java Enterprise Edition, JaveEE, J2EE, or
 just JEE. We will, however, show how to tie your Spring container into this new web application.
 
-Part 1
+Demo 1
 ------
 
 Like every new programming assignment, we'll start with "Hello, World!" This demo will make the fewest possible changes
-such that we'll be able to see our application from a web browser.
+such that we'll be able to see our application from a web browser. Note that these changes have _nothing_ to do with
+Spring.
 
 1. Java web applications are bundled with a different extension: "war" instead of "jar." Tell Maven that this is a web
    application by adding a new XML tag: `<packaging>war</packaging>`
@@ -60,5 +61,44 @@ such that we'll be able to see our application from a web browser.
 *  The application can be built and started with the following Maven command: `mvn clean tomcat7:run`. The Tomcat plugin
    will default to executing on port 8080, so point your web browser to [http://localhost:8080/tng/pokemon][1] and bask
    in the beauty that is your HTML content being served through Java.
+
+Demo 2 - Part 1 - Say "Hello"
+------
+
+Now it's time to write some real code and make our Spring application respond to the web. No more static HTML files (feel
+free to delete `index.html` if you choose). Lots of changes in this demo, so get ready...
+
+1. Providing special packaging instructions for our WAR wasn't required by a basic HTML application, but anything more
+   complex requires configuration via Maven's `org.apache.maven.plugins:maven-war-plugin`. Add an invocation of that
+   plugin and provide `src/main/webapp/WEB-INF/web.xml` to the `<webXml>` tag in the configuration.
+*  Two new dependencies are needed for even the bare bones basics of SpringMVC to function. Add the following to
+   your `pom.xml`:
+   * `org.springframework:spring-webmvc` (compile)
+   * `javax.servlet:javax.servlet-api` (provided) (this dependency is easy to forget, but weird things happen when you
+     don't add it)
+*  Create your first ever "controller": `com.uprr.app.tng.spring.controller.HeartbeatController`. Having a
+   "HeartbeatController" is a common pattern that can be useful for quickly determining whether or not your Java server
+   is "up." We'll use this class for demonstrating various functionality provided by the SpringMVC module.
+*  In proper TDD fashion, the first thing we should do after creating the controller is to create a unit test for it.
+   Once created, we'll set up the boiler plate code that every controller's test class needs. It should be run with
+   Mockito's `MockitoJUnitRunner` and it should have a setup method which builds an instance of `MockMcv` via
+   `MockMvcBuilders.standaloneSetup(...)`. Note that this is a very new concept for UP, and there's a reasonable chance
+   that you will be the first person to show your team this new way to test controllers.
+*  SpringMVC endpoints (services) can be invoked in our test by method by invoking `this.mockMvc.perform(...)`. The
+   input to `.perform(...)` is typically something like `MockMvcRequestBuilders.get("/some/service")` (`.get()` will
+   invoke an HTTP `GET` service, `.post()` a `POST` service, and so on). The return value of `this.mockMvc.perform(...)`
+   can then be checked by invoking `.andExpect(...)` with various values gathered from the static methods on
+   `MockMvcResultsMatchers`. This entire test method can often be written a single, fluid method call (but be aware,
+   that can make debugging via breakpoints difficult, so temporary local variables may come in handy).
+   * Create a test method which invokes `/heartbeat/get` and asserts that the status code is 200 and the response body
+     is a string with the appropriate value
+     
+Demo 2 - Part 2 - Add the Controller to the Spring Container
+------------------------------------------------------------
+
+Having a unit test is good, but we still can't deploy this application to a server. Spring doesn't know that our 
+controller even exists.
+
+... Coming soon...
 
 [1]: http://localhost:8080
