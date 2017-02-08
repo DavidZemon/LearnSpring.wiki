@@ -20,20 +20,27 @@ understand the basic components in a Spring MVC project.
 
 ### Lab 2
 1. Create a new Pokemon controller following similar patterns to the heartbeat controller. The controller should have one
-   endpoint mapped to `/pokemon/get` with a path variable at the end of the path which is used for the ID of the
-   Pokemon. The endpoint should query the database and return the appropriate `Pokemon` object for the requested ID.
+   endpoint mapped to `/pokemon/get` with the `GET` verb and a single path variable at the end of the path which is used
+   for the ID of the Pokemon. The endpoint should query the database and return the appropriate `Pokemon` object for the
+   requested ID.
 
 ### Lab 3
 Add remaining crud operations to the controller.
 
-1. Implement the create method.
-   * Create a new POJO named PokemonCreateRequest which stores the id and hp each as type Integer.
+1. Implement the create service. Its path should be `/pokemon/create`, it should utilize the `POST` verb and accept a JSON
+   object in its request body with two integer properties: `hp`, and `attack`. The service should return a complete
+   `Pokemon` object. 
+   * Create a new POJO named `PokemonCreateRequest` which stores the HP and attack each as type `Integer`. Common practice
+     is to put such objects in a new package named `pojo` or `dto` (I personally prefer `pojo`).
    * Write a test case for the create method.  It will take a parameter PokemonCreateRequest and will return type Pokemon.
    * Implement the create method as described above.
-*  Implement the delete method.
-   * Write a test case for the delete method. It will have void return type.
-   * Implement the delete method as described above.
-*  Implement the update method.
-   * Create a new POJO named PokemonUpdateRequest which stores the id, hp, and attack.
-   * Write a test case for the update method. The method will have a void return type.
-   * Implement the update method.
+*  Implement the delete method. It should be mapped to `/pokemon/delete` and should utilize a single path variable at the 
+   end of the path to describe the Pokemon to delete. Its response body should be empty.
+*  Implement the update method. It should be mapped to `/pokemon/update`, it should not have any path or query parameters
+   and it should accept a response body in JSON form with three properties (all integers): `id`, `hp`, and `attack`. It
+   should have an empty response body. Invoking this service should should update the HP and attack of the Pokemon with
+   the provided ID.
+   * Create a new POJO named PokemonUpdateRequest which stores the ID, HP, and attack. Common practice is to put such
+     objects in a new package named `pojo` or `dto` (I personally prefer `pojo`).
+
+We recommend creating new POJOs (as opposed to re-using `Pokemon`) because request methods such as these have changed frequently in the past, and you might find yourself changing these in future labs too...
