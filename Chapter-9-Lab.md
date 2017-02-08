@@ -34,12 +34,12 @@ Add remaining crud operations to the controller.
      is to put such objects in a new package named `pojo` or `dto` (I personally prefer `pojo`).
    * Write a test case for the create method.  It will take a parameter PokemonCreateRequest and will return type Pokemon.
    * Implement the create method as described above.
-*  Implement the delete method. It should be mapped to `/pokemon/delete` and should utilize a single path variable at the 
+*  Implement the delete method. It should be mapped to `/pokemon/delete` with the `POST` verb and should utilize a single path variable at the 
    end of the path to describe the Pokemon to delete. Its response body should be empty.
-*  Implement the update method. It should be mapped to `/pokemon/update`, it should not have any path or query parameters
-   and it should accept a response body in JSON form with three properties (all integers): `id`, `hp`, and `attack`. It
-   should have an empty response body. Invoking this service should should update the HP and attack of the Pokemon with
-   the provided ID.
+*  Implement the update method. It should be mapped to `/pokemon/update` with the `POST` verb, it should not have any path
+   or query parameters and it should accept a response body in JSON form with three properties (all integers): `id`, `hp`, 
+   and `attack`. It should have an empty response body. Invoking this service should should update the HP and attack of
+   the Pokemon with the provided ID.
    * Create a new POJO named PokemonUpdateRequest which stores the ID, HP, and attack. Common practice is to put such
      objects in a new package named `pojo` or `dto` (I personally prefer `pojo`).
 
