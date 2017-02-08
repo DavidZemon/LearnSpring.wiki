@@ -19,8 +19,9 @@ understand the basic components in a Spring MVC project.
    * Write the implementation for this method.
 
 ### Lab 2
-1. Create a new PokemonController following similar patterns to the heartbeat Controller. The controller should have one
-   "get" method with int parameter "id" and return type Pokemon.
+1. Create a new Pokemon controller following similar patterns to the heartbeat controller. The controller should have one
+   endpoint mapped to `/pokemon/get` with a path variable at the end of the path which is used for the ID of the
+   Pokemon. The endpoint should query the database and return the appropriate `Pokemon` object for the requested ID.
 
 ### Lab 3
 Add remaining crud operations to the controller.
