@@ -188,10 +188,11 @@ In the previous demo, we created an exception handler to handle `MyCustomExcepti
 ### Lab 2
 In this lab you're going to replace all existing validation in Java with bean validation.
 
-1. Remove the validation we added inside `PokemonController` (from Lab 1). Delete the custom exception class and
-   exception handler method that we added in the last lab. Keep the test cases though. Our goal is to make those tests
-   pass.
-*  Add the following dependencies to your pom
+1. Remove the validation we added inside `PokemonController` (from Lab 1). Delete the custom exception class
+   (`BadRequestException`) and its exception handler method that we added in the last lab. Keep the test cases though. Our
+   goal is to make those tests pass.
+*  Add the following dependencies to your pom. Note that `validation-api` provides the annotations themselves and 
+   `hibernate-validator` provides the business logic necessary for the annotations to _do_ something useful.
 
    ```.xml
    <dependency>
