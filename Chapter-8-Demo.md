@@ -92,13 +92,38 @@ free to delete `index.html` if you choose). Lots of changes in this demo, so get
    that can make debugging via breakpoints difficult, so temporary local variables may come in handy).
    * Create a test method which invokes `/heartbeat/get` and asserts that the status code is 200 and the response body
      is a string with the appropriate value
-     
+
 Demo 2 - Part 2 - Add the Controller to the Spring Container
 ------------------------------------------------------------
 
-Having a unit test is good, but we still can't deploy this application to a server. Spring doesn't know that our 
+Having a unit test is good, but we still can't deploy this application to a server. Spring doesn't know that our
 controller even exists.
 
-... Coming soon...
+1. Add the controller as a bean. "Controller" is a new pattern in the code (like DAO), so it belongs in its own
+   configuration class. Nothing fancy is needed here - just a simple bean with no dependencies. Simply having a bean in
+   the Spring container whose class is annotated with `@Controller` is all that is necessary to wire in new controllers
+   to an existing Spring MVC project.
+*  Unfortunately, this isn't an existing Spring MVC project, it's a brand new one. Our web application deployment
+   descriptor will inform the Java server where our applications entry point is. We'll do that by listing out all of our
+   applications servlets and what parameters should be provided to those servlets. Because we're smart and we're using
+   Spring to wire our project, we can take advantage of Spring's `DispatcherServlet` which provides all of the hard,
+   long complicated code for implementing the `Servlet` interface.
+*  The new servlet needs to know about our Spring application, so provide it with a `<context-param>` whose name is
+   `contextConfigLocation` and value is the fully-qualified name to our main configuration class:
+   `com.uprr.app.tng.spring.config.MainConfig`. The other context parameter in the demo is boiler plate and we don't
+   really care about it... just add it.
+*  With the servlet loaded by the server, we need to inform the server which requests should be routed to our new
+   servlet. This is because a single deployable unit (the WAR file) can have _multiple_ servlets (not that this happens
+   at UP very often, but it's possible so we must code for it). In other words, we have to "map" our servlet to a URL.
+   Add the `<servlet-mapping>` tag and map the new `PokemonServlet` to `/secure/jas`. The `/secure` is a standard UP
+   phenomenon that informs our Apache server that the application should be secured via SiteMinder. The `/jas` is a
+   convention that allows us to disambiguate Java service calls from static content such as HTML files.
+*  Finally, add some boiler plate code for the `<context-listener>` that is black magic and doesn't matter. This
+   completes the `web.xml` file.
+*  Before we can deploy our WAR, we'll need to connect `ControllerConfig` to the rest of our Spring container. Remember:
+   our `web.xml` is pointing to `MainConfig`, but `MainConfig` is not yet importing `ControllerConfig`. Go ahead and add
+   a reference to `ControllerConfig` in `MainConfig`'s invocation of `@Import`.
+
+
 
 [1]: http://localhost:8080
