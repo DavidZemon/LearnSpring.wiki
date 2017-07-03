@@ -13,5 +13,5 @@ The pages listed below contain information on demos and detailed instructions on
 * [Chapter 6 - Demo - Spring JDBC](Chapter-6-Demo)
 * [Chapter 6 - Lab - Spring JDBC](Chapter-6-Lab)
 * [Chapter 8 - Demo - Web Module](Chapter-8-Demo)
-* [Chapter 9 - Lab - Handling Requests](Chapter-9-Lab)
-* [Chapter 10 - Lab - Error Handling and Validation](Chapter-10-Lab)
+* [Chapter 8 - Lab - Handling Requests](Chapter-8-Lab)
+* [Chapter 9 - Lab - Error Handling and Validation](Chapter-9-Lab)
