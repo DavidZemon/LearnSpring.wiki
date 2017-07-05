@@ -17,7 +17,7 @@ Some database queries and test cases have been written for you. Add the remainin
    * Use the Pokemon ID that you acquired from the previous query to write an insert statement. Again, choose the
     appropriate method to use from the [JdbcOperations][1] interface.
    * Ensure your new test is passing.
-1. Implement a delete method with `void` return type and which accepts a Pokemon ID.
+1. Implement a delete method which accepts a Pokemon ID and has a `void` return type.
    * Write a test case for the delete method described above.
    * Choose and invoke an appropriate method on the [JdbcOperations][1] interface to use for deletion of
      data.
