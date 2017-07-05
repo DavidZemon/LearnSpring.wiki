@@ -18,7 +18,10 @@ Some database queries and test cases have been written for you. Add the remainin
     appropriate method to use from the [JdbcOperations][1] interface.
    * Ensure your new test is passing.
 1. Implement a delete method which accepts a Pokemon ID and has a `void` return type.
-   * Write a test case for the delete method described above.
+   * Write a test case for the delete method described above. There is a foreign constraint from the (yet unused)
+     POKEMON_LOCATION table to the POKEMON table that will prevent you from deleting the only Pokemon in the POKEMON 
+     table. For this reason, it is recommended that your new test method create a new Pokemon, then assert that the 
+     Pokemon was successfully created, then delete the Pokemon and assert that the deletion passed.
    * Choose and invoke an appropriate method on the [JdbcOperations][1] interface to use for deletion of
      data.
    * Ensure your new test is passing.
