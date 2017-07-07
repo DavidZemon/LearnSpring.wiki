@@ -13,4 +13,4 @@ In this lab you will add a new method to `HeartbeatController` that serves a fil
 1. Add a GET method named whatever you like that serves a file of your choosing in the `HeartbeatController`.
 *  For example, a getPokemonNames method could return a text file with a list of pokemon names (this wouldn't be dynamic) or a getPokemonLogo method could return an image with the pokemon logo.
 *  There are lots of ways to do this lab... use google to help you find at least one example
-Extra Credit. Add a test to `HeartbeatControllerTest` to test the method.
+2. (Extra Credit) Add a test to `HeartbeatControllerTest` to test the method.
